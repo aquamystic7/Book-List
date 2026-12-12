@@ -1,3 +1,52 @@
 body {
-    background-color: #FCE7F3;
+    margin: 0 auto !important;
+    max-width: 1024px;
+}
+.head {
+    align-items: center;
+    display: flex;
+    padding: 2rem 0;
+}
+.head h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+#myInput {
+    width: 100%;
+    max-width: 40%;
+    margin: 30px auto 0;
+    display: flex;
+}
+.form-container {
+    padding: 0 15%;
+}
+.table-hover {
+    margin-top: 2rem;
+}
+input[type="submit"] {
+    display: flex;
+    justify-content: center;
+    width: 30%;
+    margin: auto;
+}
+table td.delete-btn {
+    padding-top: 0.4rem;
+}
+.table td {
+    vertical-align: middle !important;
+}
+#del-list-btn {
+    display: flex;
+    justify-content: center;
+    width: 20%;
+    float: right;
+    background-color: darkred;
+    border-color: transparent;
+}
+#del-list-btn:hover {
+    background-color: #7f1a1a;
+    border-color: transparent;
+}
+#del-list-btn:focus {
+    box-shadow: none;
 }
