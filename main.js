@@ -62,5 +62,58 @@ class Store {
         books.forEach((book, index) => {
             book.title === title && books.splice(index, 1);
         });
+        books.length === 0 && (deleteBtn.disabled = true);
+        localStorage.setItem("books", JSON.stringify(books));
     }
 }
+document.addEventListener("DOMContentLoaded", UI.displayBooks);
+document.querySelector("#book-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const title = document.querySelector("#title").value;
+    const author = document.querySelector("#author").value;
+    const publisher = document.querySelector("#publisher").value;
+    const book = new Book(title, author, publisher);
+
+    UI.addBookToList(book);
+    Store.addBook(book);
+    UI.clearFields();
+});
+bookList.addEventListener("click", (e) => {
+    UI.deleteBook(e.target);
+    Store.removeBook(
+    e.target.parentElement.previousElementSibling.previousElementSibling
+     .previousElementSibling.textContent
+);
+});
+deleteBtn.addEventListener("click", function(){
+    bookList.parentNode.removeChild(bookList);
+    deleteBtn.disabled = true;
+    localStorage.removeItem("books");
+});
+function searchBook() {
+    const filter = input.value.toUpperCase();
+    for (i = 0; i < books.length; i++) {
+        const title = books[i].getElementsByTagName("td")[0];
+        const author = books[i].getElementsByTagName("td")[1];
+        const publisher = books[i].getElementsByTagName("td")[2];
+
+        if (title || author || publisher) {
+            const titleValue = title.textContent || title.innerText;
+            const authorValue = author.textContent || author.innerText;
+            const publisherValue = publisher.textContent || publisher.innerText;
+
+            if (
+                filterBook(titleValue, filter) ||
+                filterBook(authorValue, filter) ||
+                filterBook(publisherValue, filter)
+            ) {
+                books[i].style.display = "";
+            } else {
+                books[i].style.display = "none";
+            }
+        }
+    }
+}
+const filterBook = (param, filter) => {
+    return param.toUpperCase().indexOf(filter) > -1;
+};
