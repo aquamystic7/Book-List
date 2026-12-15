@@ -50,3 +50,13 @@ table td.delete-btn {
 #del-list-btn:focus {
     box-shadow: none;
 }
+.footer {
+    margin-top: 60px;
+    padding: 25px 20px;
+    text-align: center;
+}
+.footer p {
+    margin: 0;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
