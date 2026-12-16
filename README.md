@@ -2,7 +2,7 @@
 Hey!! This is a site Book List a place where we can keep records of our books or the books we want to buy..
 
 ## SCREENSHOT AND DEMOS 
-Demo link :- https://yourbooklist.xyz
+Demo link :- https://yourbooklist.xyz or https://yourbook-list.vercel.app because sometimes idk why but the first one doesn't work, this is because GitHub there is some glitch or smthg 
 
 # SCREENSHOT 
 <img src="ss1.jpg">
