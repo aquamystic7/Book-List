@@ -13,6 +13,8 @@ Demo link :- https://yourbooklist.xyz or https://yourbook-list.vercel.app becaus
 2. It store data locally on your device so you can get your list back after refreshing or closing tab.
 3. Works Smoothly on Desktop and Mobile Browser.
 4. search feature that works for Author, publisher and Book name also.
+5. Required fields
+6. Delete all List at once
 
 ## What I can add more..
 If I get more time I can add whistlist section, Dark mode, Images of the books and more. If get times atleast I can try...
